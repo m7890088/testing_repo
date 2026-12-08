@@ -49,6 +49,33 @@
       "status": "active",
       "confirmed": true,
       "enrolled_by": "prt_01M9B3ZDJG0F5HYA0RQ0GXMG8H"
+    },
+    {
+      "participant_id": "prt_01M9BHQ559X6JPPJFHF8S4KWVP",
+      "type": "human",
+      "name": "Sam (sambitar)",
+      "keys": [
+        {
+          "algorithm": "ssh",
+          "key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBZt5WA2vw/A4HDcSLJr/XJxGBNu4KM+FI7K2KEt/HEp",
+          "fingerprint": "SHA256:2OZyS+zZAIEOaErSgyZWDjCnU96MO4ME/htm3oHjZc0",
+          "added_by": "prt_01M9B3ZDJG0F5HYA0RQ0GXMG8H",
+          "added_at": "2026-12-08T19:22:35Z"
+        }
+      ],
+      "capabilities": [
+        "code.read",
+        "code.write",
+        "contract.create",
+        "contract.accept",
+        "contract.verify"
+      ],
+      "trust": "trusted",
+      "status": "active",
+      "confirmed": false,
+      "enrolled_by": "prt_01M9B3ZDJG0F5HYA0RQ0GXMG8H",
+      "created_at": "2026-12-08T19:22:35Z",
+      "updated_at": "2026-12-08T19:22:35Z"
     }
   ]
 }
