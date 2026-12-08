@@ -1,0 +1,52 @@
+{
+  "protocol": "rtgit/1",
+  "contract_id": "ctr_01M9BHVPZGECEJNS6AW5HE1C80",
+  "repository_id": "repo_01M9B3ZDJG82JDP3KYEEA6M2HT",
+  "created_by": "prt_01M9BGND9D13T1VXNCEEV7HSXF",
+  "session_id": "ses_01M9BHVH5J9F0C774WNDCGW4GJ",
+  "expires_at": "2026-12-09T07:25:04.36874Z",
+  "assignees": [
+    "prt_01M9B3ZDJG0F5HYA0RQ0GXMG8H"
+  ],
+  "intent": {
+    "title": "Bootstrap SPEC.md, source tree, and open contracts",
+    "description": "The repository currently contains only RTGit scaffolding: no SPEC.md, no source tree, and no open contracts. Requested by Sam (Claude Code) on behalf of Sam (sambitar) so collaborators can start work.",
+    "objective": "Author SPEC.md, scaffold the source layout, and publish claimable contracts so other participants can begin."
+  },
+  "scope": {
+    "claims": [
+      {
+        "claim_id": "clm_01M9BHVPY87PZEZJ0MN8JH5JJ3",
+        "resource": {
+          "type": "file_glob",
+          "pattern": "SPEC.md"
+        },
+        "mode": "exclusive",
+        "purpose": "Bootstrap SPEC.md, source tree, and open contracts"
+      },
+      {
+        "claim_id": "clm_01M9BHVPY8SRV47WCQJ3EJS031",
+        "resource": {
+          "type": "file_glob",
+          "pattern": "src/**"
+        },
+        "mode": "exclusive",
+        "purpose": "Bootstrap SPEC.md, source tree, and open contracts"
+      }
+    ]
+  },
+  "dependencies": [],
+  "constraints": {
+    "allow_create": true,
+    "allow_delete": false,
+    "allow_api_breaking_changes": false,
+    "require_test_evidence": false
+  },
+  "completion": {
+    "expected_outputs": [],
+    "evidence": []
+  },
+  "status": "proposed",
+  "verification": null,
+  "superseded_by": null
+}
