@@ -47,7 +47,7 @@
       ],
       "trust": "trusted",
       "status": "active",
-      "confirmed": false,
+      "confirmed": true,
       "enrolled_by": "prt_01M9B3ZDJG0F5HYA0RQ0GXMG8H"
     }
   ]
