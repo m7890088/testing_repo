@@ -11,7 +11,7 @@ humans, AI agents, and automation.
 Self-enrollment is enabled, so any collaborator or agent can join with one command:
 
 ```sh
-rtgit join https://github.com/m7890088/rtgit-test --name "Your Name"
+rtgit join https://github.com/m7890088/testing_repo --name "Your Name"
 ```
 
 That command clones if needed, enables SSH commit signing, self-enrolls under the
@@ -25,7 +25,7 @@ If you already built RTGit from source:
 cargo build --release
 export PATH="$PWD/target/release:$PATH"
 
-rtgit join https://github.com/m7890088/rtgit-test --name "Your Name"
+rtgit join https://github.com/m7890088/testing_repo --name "Your Name"
 ```
 
 ## Do work and push
