@@ -1,0 +1,30 @@
+{
+  "protocol": "rtgit/1",
+  "participants": [
+    {
+      "participant_id": "prt_01M9B3ZDJG0F5HYA0RQ0GXMG8H",
+      "type": "human",
+      "name": "Mahmoud Omeir",
+      "keys": [
+        {
+          "algorithm": "ssh",
+          "key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFeqJ8crP8ZL1JeVs+JeWJ87veP6wfrMrxFiqb4vDyIM m.atari@live.com",
+          "fingerprint": "SHA256:XgrDHQDRs8dsdC9P3RBDYqM+TIbS5YBGDh2aFLlmLu8"
+        }
+      ],
+      "capabilities": [
+        "code.read",
+        "code.write",
+        "contract.create",
+        "contract.accept",
+        "contract.verify",
+        "contract.admin",
+        "map.approve"
+      ],
+      "trust": "trusted",
+      "status": "active",
+      "confirmed": true,
+      "enrolled_by": "prt_01M9B3ZDJG0F5HYA0RQ0GXMG8H"
+    }
+  ]
+}

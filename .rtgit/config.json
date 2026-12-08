@@ -1,0 +1,23 @@
+{
+  "protocol": "rtgit/1",
+  "repository_id": "repo_01M9B3ZDJG82JDP3KYEEA6M2HT",
+  "project_name": "rtgit-test",
+  "matching": {
+    "case_sensitive": true
+  },
+  "sessions": {
+    "heartbeat_ms": 30000,
+    "lease_ms": 90000,
+    "idle_ms": 300000,
+    "expired_ms": 900000
+  },
+  "policy": {
+    "self_accept": false,
+    "self_verify": false,
+    "evidence_required": true,
+    "require_test_evidence": false
+  },
+  "relays": [
+    "wss://hushrelay.space/rtgit"
+  ]
+}
