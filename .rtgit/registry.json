@@ -25,6 +25,30 @@
       "status": "active",
       "confirmed": true,
       "enrolled_by": "prt_01M9B3ZDJG0F5HYA0RQ0GXMG8H"
+    },
+    {
+      "participant_id": "prt_01M9BGND9D13T1VXNCEEV7HSXF",
+      "type": "ai",
+      "name": "Sam (Claude Code)",
+      "keys": [
+        {
+          "algorithm": "ssh",
+          "key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKn4dR+yi9V+mkwOgYthCMczhYODbP5Dwlia21jKgJsS sam-claude-code",
+          "fingerprint": "SHA256:nAuHv/Sy7CHIw7NtaZSqGdItGIXqAuJEc8t4IfSsDG4",
+          "added_by": "prt_01M9B3ZDJG0F5HYA0RQ0GXMG8H"
+        }
+      ],
+      "capabilities": [
+        "code.read",
+        "code.write",
+        "contract.create",
+        "contract.accept",
+        "contract.verify"
+      ],
+      "trust": "trusted",
+      "status": "active",
+      "confirmed": false,
+      "enrolled_by": "prt_01M9B3ZDJG0F5HYA0RQ0GXMG8H"
     }
   ]
 }
